@@ -5,6 +5,8 @@ Static website for Premier AI Consulting LLC, hosted free on GitHub Pages.
 - `/` company home page
 - `/eleven-fall/` Eleven Fall support page (App Store "Support URL")
 - `/eleven-fall/privacy.html` Eleven Fall privacy policy (App Store "Privacy Policy URL")
+- `/mulch-mogul/` Mulch Mogul support page (App Store "Support URL")
+- `/mulch-mogul/privacy.html` Mulch Mogul privacy policy (App Store "Privacy Policy URL")
 
 ## Domain (Namecheap → Advanced DNS)
 Host records:
