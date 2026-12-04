@@ -17,3 +17,10 @@ a{color:var(--accent)}
 .tiles span b{font-size:.62em}
 footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 footer a{color:var(--muted)}
+
+.app{display:flex;gap:16px;align-items:flex-start}
+.app-icon{flex:0 0 64px;width:64px;height:64px;border-radius:15px;display:block}
+.app-icon-blank{display:grid;place-items:center;background:#22283d;color:var(--muted);font-weight:800;font-size:26px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0 8px}
+.shots img{width:100%;height:auto;border-radius:16px;border:1px solid var(--line);display:block}
+@media (max-width:520px){.shots{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.shots img{border-radius:10px}}
