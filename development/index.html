@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Custom Software &amp; App Development | Premier AI Consulting LLC</title>
+<meta name="description" content="Custom software, mobile apps and AI solutions built by Premier AI Consulting LLC. Tell us about your project.">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" type="image/png" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+</head>
+<body>
+<main>
+  <header>
+    <a class="brand" href="/">Premier AI Consulting LLC</a>
+    <nav><a href="/development/">Development</a><a href="/eleven-fall/">Eleven Fall</a><a href="/mulch-mogul/">Mulch Mogul</a></nav>
+  </header>
+
+  <h1>Custom Software &amp; App Development</h1>
+  <p class="lead">We design and build software that fits how your business actually works, from first idea to App Store launch.</p>
+
+  <h2>What we build</h2>
+  <ul>
+    <li><strong>iPhone and Android apps</strong>, from prototype through App Store and Google Play release.</li>
+    <li><strong>Web applications</strong> and customer or staff portals.</li>
+    <li><strong>Internal tools</strong> and dashboards that replace spreadsheets and manual steps.</li>
+    <li><strong>AI and automation</strong>, including AI features added to products you already have.</li>
+    <li><strong>Video and security systems</strong>, including camera management and video analytics integrations.</li>
+  </ul>
+
+  <h2>Tell us about your project</h2>
+  <p>Fill out the form and we'll reply within two business days.</p>
+
+  <form class="card intake" action="https://formspree.io/f/moewjwpg" method="POST">
+    <input type="hidden" name="_subject" value="New development inquiry">
+    <!-- Honeypot: hidden from people. Formspree drops submissions that fill it in. -->
+    <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+    <div class="row">
+      <label>Name <span class="req">*</span>
+        <input type="text" name="name" required autocomplete="name">
+      </label>
+      <label>Email <span class="req">*</span>
+        <input type="email" name="email" required autocomplete="email">
+      </label>
+    </div>
+
+    <div class="row">
+      <label>Company
+        <input type="text" name="company" autocomplete="organization">
+      </label>
+      <label>Phone
+        <input type="tel" name="phone" autocomplete="tel">
+      </label>
+    </div>
+
+    <fieldset>
+      <legend>What do you need? <span class="req">*</span></legend>
+      <div class="checks">
+        <label class="check"><input type="checkbox" name="project_type" value="Mobile app (iPhone/Android)"> Mobile app</label>
+        <label class="check"><input type="checkbox" name="project_type" value="Web application"> Web application</label>
+        <label class="check"><input type="checkbox" name="project_type" value="Internal tool / dashboard"> Internal tool or dashboard</label>
+        <label class="check"><input type="checkbox" name="project_type" value="AI / automation"> AI or automation</label>
+        <label class="check"><input type="checkbox" name="project_type" value="Video / security systems"> Video or security systems</label>
+        <label class="check"><input type="checkbox" name="project_type" value="Not sure yet"> Not sure yet</label>
+      </div>
+    </fieldset>
+
+    <label>Describe your project <span class="req">*</span>
+      <textarea name="description" rows="6" required placeholder="What problem are you solving, who will use it, and is there anything already built?"></textarea>
+    </label>
+
+    <div class="row">
+      <label>Timeline
+        <select name="timeline">
+          <option value="">Choose one</option>
+          <option>As soon as possible</option>
+          <option>1 to 3 months</option>
+          <option>3 to 6 months</option>
+          <option>6+ months</option>
+          <option>Just exploring</option>
+        </select>
+      </label>
+      <label>Budget range
+        <select name="budget">
+          <option value="">Choose one</option>
+          <option>Under $5,000</option>
+          <option>$5,000 to $15,000</option>
+          <option>$15,000 to $50,000</option>
+          <option>$50,000+</option>
+          <option>Not sure yet</option>
+        </select>
+      </label>
+    </div>
+
+    <label>How did you hear about us?
+      <input type="text" name="referral">
+    </label>
+
+    <button type="submit">Send inquiry</button>
+    <p class="note">We use your details only to reply about your project.</p>
+  </form>
+
+  <footer>© 2026 Premier AI Consulting LLC</footer>
+</main>
+<script>
+// Require at least one "What do you need?" box before submitting.
+document.querySelector('form.intake').addEventListener('submit', function (e) {
+  var boxes = this.querySelectorAll('input[name="project_type"]');
+  if (![].some.call(boxes, function (b) { return b.checked; })) {
+    e.preventDefault();
+    boxes[0].setCustomValidity('Please choose at least one option.');
+    boxes[0].reportValidity();
+  }
+});
+document.querySelectorAll('input[name="project_type"]').forEach(function (b) {
+  b.addEventListener('change', function () {
+    document.querySelector('input[name="project_type"]').setCustomValidity('');
+  });
+});
+</script>
+</body>
+</html>
