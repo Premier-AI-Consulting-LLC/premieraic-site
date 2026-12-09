@@ -42,3 +42,4 @@ footer a{color:var(--muted)}
 .intake button:hover{filter:brightness(1.08)}
 .intake .note{color:var(--muted);font-size:13px;margin:12px 0 0}
 @media (max-width:520px){.intake .row,.intake .checks{grid-template-columns:1fr;gap:0}.intake .checks{gap:6px}}
+.intake [hidden]{display:none}
